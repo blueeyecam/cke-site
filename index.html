@@ -1,3 +1,7 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>CK Enterprises</title>
 <script defer src="https://analytics.apps.camkarlenterprises.com/script.js?siteId=645f6d1b-0515-4bb4-bad0-04b559c14074"></script>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -151,9 +155,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section id="ventures"><div class="wrap">
   <div class="head reveal"><span class="label">01 / Projects</span><h2>One company. Several projects.</h2><p>Each one is a project in progress. CK Enterprises is the company behind all of them.</p></div>
   <div class="grid">
-    <a class="v reveal" href="https://profilepro.online" target="_blank" rel="noopener"><div class="top"><span class="dot">Early release</span><span>Consumer</span></div><h3>ProfilePro</h3><p>AI-assisted studio portraits for men, made from your own photos. For dating, work and social profiles.</p><span class="go">profilepro.online ↗</span></a>
-    <a class="v reveal" href="https://seozion.com" target="_blank" rel="noopener"><div class="top"><span class="dot">In build</span><span>Small business</span></div><h3>SEO Zion</h3><p>Checks a small-business website, finds what holds it back on Google, Maps and AI search, and gives a plain-English fix plan. Comprehensive competitor analysis.</p><span class="go">seozion.com ↗</span></a>
-    <a class="v reveal" href="https://slopdox.com" target="_blank" rel="noopener"><div class="top"><span class="dot">In build</span><span>Website owners</span></div><h3>SlopDox</h3><p>Every service your website runs on in one ledger: what it costs, when it renews, and a warning before anything lapses.</p><span class="go">slopdox.com ↗</span></a>
+    <a class="v reveal" href="https://profilepro.online" target="_blank" rel="noopener"><div class="top"><span class="dot">Live</span><span>Consumer</span></div><h3>ProfilePro</h3><p>AI-assisted studio portraits for men, made from your own photos. For dating, work and social profiles.</p><span class="go">profilepro.online ↗</span></a>
+    <a class="v reveal" href="https://seozion.com" target="_blank" rel="noopener"><div class="top"><span class="dot">In build</span><span>Small business</span></div><h3>SEOzion</h3><p>Checks a small-business website, finds what holds it back on Google, Maps and AI search, and gives a plain-English fix plan. Comprehensive competitor analysis.</p><span class="go">seozion.com ↗</span></a>
+    <a class="v reveal" href="https://slopdox.com" target="_blank" rel="noopener"><div class="top"><span class="dot">Live</span><span>Website owners</span></div><h3>SlopDox</h3><p>Every service your website runs on in one ledger: what it costs, when it renews, and a warning before anything lapses.</p><span class="go">slopdox.com ↗</span></a>
     <a class="v reveal" href="#card"><div class="top"><span class="dot">Pilot</span><span>Local trades</span></div><h3>AI Visibility</h3><p>People now ask AI who to call. We check what it says about a local business and fix what is missing.</p><span class="go">Ask for a free check →</span></a>
   </div>
 </div></section>
@@ -204,7 +208,7 @@ SIGNAL.items.forEach(i=>{const a=document.createElement('a');a.className='row';a
   const tm=document.createElement('time');tm.textContent=i.t;const d=document.createElement('div');
   const h=document.createElement('h3');h.textContent=i.h;const p=document.createElement('p');p.textContent=i.n;d.append(h,p);
   const ar=document.createElement('span');ar.className='arrow';ar.textContent='↗';a.append(tm,d,ar);feed.append(a);});
-const tk=['ProfilePro <b>early release</b>','SEO Zion <b>in build</b>','SlopDox <b>in build</b>','AI Visibility <b>pilot</b>','Custom AI agents <b>built to order</b>','Signal updated <b>'+SIGNAL.updated+'</b>'];
+const tk=['ProfilePro <b>live</b>','SEOzion <b>in build</b>','SlopDox <b>live</b>','AI Visibility <b>pilot</b>','Custom AI agents <b>built to order</b>','Signal updated <b>'+SIGNAL.updated+'</b>'];
 document.getElementById('tick').innerHTML=tk.map(s=>'<span>'+s+'</span>').join('').repeat(4);
 
 // Reveal on scroll
