@@ -7,6 +7,14 @@
 <script defer src="https://analytics.apps.camkarlenterprises.com/script.js?siteId=645f6d1b-0515-4bb4-bad0-04b559c14074"></script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="CK Enterprises. Websites, online listings and custom automation for small business.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://camkarlenterprises.com/">
+<meta property="og:title" content="CK Enterprises">
+<meta property="og:description" content="Websites, online listings and custom automation for small business.">
+<meta property="og:image" content="https://camkarlenterprises.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 :root{
@@ -44,6 +52,7 @@ nav a.pill:hover{color:var(--bg)}
 .hero h1{font-size:clamp(40px,6.6vw,84px);font-weight:700;max-width:11ch;margin:18px 0 22px}
 .hero h1 em{font-style:normal;text-decoration:underline;text-decoration-color:var(--ember);text-decoration-thickness:.07em;text-underline-offset:.13em;text-decoration-skip-ink:none}
 .hero p{max-width:46ch;font-size:clamp(16px,1.6vw,19px);color:var(--muted);margin:0 0 30px;font-weight:400}
+.copy p{text-wrap:balance}
 .heroart{justify-self:end;width:min(100%,470px);margin:0}
 .heroart img{display:block;width:100%;height:auto}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -113,7 +122,7 @@ section{padding-block:96px}
 .back li span{font-family:var(--mono);font-size:clamp(9.5px,2.6vw,12px);color:var(--muted);white-space:nowrap}
 .hint{text-align:center;font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:14px;letter-spacing:.1em;text-transform:uppercase}
 .mailbox{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:26px}
-.addr{font-family:var(--mono);font-size:clamp(14px,3.9vw,17px);padding:14px 18px;border:1px dashed var(--line2);border-radius:14px;background:var(--card);user-select:all;-webkit-user-select:all;overflow-wrap:anywhere;min-width:0}
+.addr{font-family:var(--mono);font-size:clamp(14px,3.9vw,17px);padding:14px 18px;border:1px dashed var(--line2);border-radius:14px;background:var(--card);color:var(--txt);text-decoration:none;overflow-wrap:anywhere;min-width:0}
 
 footer{border-top:1px solid var(--line2);padding-block:34px calc(34px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:13.5px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
@@ -161,12 +170,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section id="card"><div class="wrap cardsec">
   <div class="reveal">
     <div class="head" style="margin-bottom:0"><span class="label">03 / Card</span><h2>Here's my card.</h2><p>Whichever project we were talking about, this is where to reach me. Every message comes straight to the founder.</p></div>
-    <div class="mailbox"><span class="addr" id="addr">admin@camkarlenterprises.com</span><button class="btn hot" id="copy" type="button">Copy email</button></div>
+    <div class="mailbox"><a class="addr" id="addr" href="mailto:admin@camkarlenterprises.com">admin@camkarlenterprises.com</a><button class="btn hot" id="copy" type="button">Copy email</button></div>
   </div>
   <div class="reveal">
     <div class="stage"><button class="card" id="bcard" type="button" aria-label="Business card. Tap to turn over.">
       <div class="face art"><img class="cmark" src="assets/ck-mark-hero.webp" width="900" height="960" alt="" loading="lazy" decoding="async"><span class="mark"><img src="/brand/ck-mark-1.png" width="34" height="34" alt="">CK ENTERPRISES</span><div><h3>Cam</h3><small>Founder</small></div><div class="contact">admin@camkarlenterprises.com<br>camkarlenterprises.com</div></div>
-      <div class="face back"><span class="label">What we do</span><ul><li>Custom automation <span>agents that run the work</span></li><li>AEO and GEO <span>get found in AI answers</span></li><li>SEO <span>audits and fixes</span></li><li>Web apps <span>built and run</span></li></ul><div class="contact">CKE LLC · Sherman Oaks, CA</div></div>
+      <div class="face back"><span class="label">What we do</span><ul><li>Websites and apps <span>built and run</span></li><li>Online listings <span>set up and fixed</span></li><li>Custom automation <span>runs the work</span></li><li>SEO, AEO, GEO <span>get found online</span></li></ul><div class="contact">CKE LLC · Sherman Oaks, CA</div></div>
     </button></div>
     <p class="hint">Tap the card to turn it over</p>
   </div>
