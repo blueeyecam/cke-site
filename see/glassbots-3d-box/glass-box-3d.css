@@ -1,0 +1,106 @@
+/* GlassBots: the glass box you can turn and open. Everything is under .gb3, so it can't change the page around it.
+   Colours come from the page if it has them, otherwise from the same values as pages.css. */
+.gb3{--n:var(--night,#040B1E);--p:var(--panel,#0A1A33);--p2:var(--panel-2,#0E2342);--l:var(--line,#1E3F61);--c:var(--cyan,#27C1D8);--t:var(--text,#E8F1F7);--s:var(--soft,#B5C8D8);--g:var(--gold,#E0B44C);--r:var(--red,#E07A6E);--ok:var(--green,#6FD08C);color:var(--t);overflow-x:clip}
+.gb3 [hidden]{display:none!important}
+.gb3-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.gb3-app{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.gb3-left{display:grid;gap:10px;justify-items:center;min-width:0}
+.gb3 button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gb3 :focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.gb3-switch{display:grid;grid-template-columns:1fr 1fr;position:relative;background:var(--p);border:1px solid var(--l);border-radius:14px;padding:4px;width:min(100%,330px)}
+.gb3-switch::before{content:"";position:absolute;inset:4px 50% 4px 4px;border-radius:10px;background:#1B2536;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s}
+.is-glass .gb3-switch::before{transform:translateX(100%);background:var(--c)}
+.gb3-switch button{position:relative;background:none;border:0;min-height:46px;border-radius:10px;font-weight:700;color:var(--s);padding:0 8px}
+.gb3-switch button[aria-pressed=true]{color:var(--t)}
+.is-glass .gb3-switch button[aria-pressed=true]{color:#04182B}
+.gb3-line{margin:0;color:var(--g);font-weight:650;line-height:1.4;text-align:center;max-width:32rem;min-height:2.8em;display:grid;align-items:center;text-wrap:balance}
+.gb3-view{position:relative;display:grid;gap:10px;justify-items:center;width:100%;min-width:0}
+.gb3-stage{position:relative;aspect-ratio:1000/960;width:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;border-radius:14px;overflow:hidden}
+.is-drag .gb3-stage,.is-drag .gb3-stage *{cursor:grabbing}
+.still .gb3-stage{cursor:default}
+.gb3-stage canvas,.gb3-still{position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block;object-fit:contain}
+.gb3-stage canvas,.gb3-still{-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 4%,#000 92%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 4%,#000 92%,transparent);mask-composite:intersect}
+.gb3-still{opacity:0;transition:opacity .6s}.gb3-still.on{opacity:1}
+.gb3-stage canvas{opacity:0;transition:opacity .5s}.live .gb3-stage canvas{opacity:1}.live .gb3-still{opacity:0}
+.gb3-spot{position:absolute;left:0;top:0;background:none;border:0;padding:0;border-radius:14px;touch-action:pan-y;will-change:transform;transition:opacity .3s}
+.gb3 .gb3-spot,.gb3 .gb3-dark{cursor:inherit}
+.gb3-spot.mid{animation:gb3in .35s backwards;animation-delay:calc(.45s + var(--i)*.14s)}
+@keyframes gb3in{from{opacity:0}}
+.gb3-spot:focus-visible{outline-offset:0}
+.gb3-spot span{position:absolute;left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap;display:flex;gap:6px;align-items:center;font-size:.9rem;font-weight:700;line-height:1;padding:5px 9px 5px 5px;border-radius:999px;background:rgba(4,11,30,.86);border:1px solid #2F6480;color:var(--t);transition:border-color .2s,background .2s}
+.gb3-spot em{font-style:normal}
+.gb3-spot i{font-style:normal;display:grid;place-items:center;min-width:20px;height:20px;border-radius:999px;background:var(--c);color:#04182B;font-size:.85rem}
+.gb3-spot:hover span,.gb3-spot:focus-visible span{border-color:var(--c);background:var(--p2)}
+.gb3-spot.on span{border-color:var(--g)}
+.gb3-spot.wait span{border-color:var(--g)}.gb3-spot.wait i{background:var(--g)}
+.gb3:not(.still).is-open .gb3-spot{opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.gb3-dark{position:absolute;left:0;top:0;background:none;border:0;border-radius:20px;padding:0;z-index:18;touch-action:pan-y}
+.gb3-dark span{position:absolute;left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap;background:var(--c);color:#04182B;font-weight:700;line-height:1.1;padding:9px 14px;border-radius:999px}
+.gb3-dark:hover span{background:#5AD6E8}
+.gb3 .gb3-whole{position:absolute;left:10px;top:10px;z-index:40;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid #2F6480;background:rgba(4,11,30,.82);font-weight:700}
+.gb3-whole:hover{background:var(--p2)}
+.gb3-turn{display:flex;align-items:center;gap:14px;color:var(--s)}
+.gb3-turn p{margin:0;font-size:1rem}
+.gb3-turn button{width:48px;height:44px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--l);background:var(--p)}
+.gb3-turn button:hover{background:var(--p2)}
+.gb3-turn button:disabled{opacity:.4}
+.gb3-turn svg{width:22px;height:22px;fill:none;stroke:var(--t);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.gb3-panel{background:var(--p);border:1px solid var(--l);border-radius:14px;padding:18px;display:grid;gap:12px;align-content:start}
+.gb3-head{display:grid;gap:4px 12px;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.gb3-head>*{grid-column:1}
+.gb3 .gb3-head .gb3-btn{grid-area:1/2/3/3;min-height:48px;padding:6px 16px}
+.gb3-panel h3{margin:0;font-size:1.35rem;line-height:1.2;outline:0}
+.gb3-panel p{margin:0;color:var(--s);line-height:1.5}.gb3-panel p b{color:var(--t)}
+.gb3-panel .gb3-count{color:var(--c);font-weight:700;line-height:1.2}
+.gb3-panel dl{margin:0;display:grid;gap:8px}
+.gb3-panel dl div{background:var(--p2);border-left:4px solid var(--c);border-radius:0 10px 10px 0;padding:9px 12px}
+.gb3-panel dl .did{border-color:var(--g)}.gb3-panel dl .out{border-color:var(--ok)}
+.gb3-panel dt{font-weight:700;font-size:.95rem;color:var(--c)}.gb3-panel .did dt{color:var(--g)}.gb3-panel .out dt{color:var(--ok)}
+.gb3-panel dd{margin:2px 0 0;line-height:1.45;font-size:1rem}
+.gb3 .gb3-panel h3:focus-visible{outline:0}
+.gb3 mark{background:#5A2622;color:#FFD9D3;padding:0 5px;border-radius:5px;font-weight:700}
+.gb3-panel .gb3-tip{color:var(--t);background:#3A2F14;border:1px solid var(--g);border-radius:10px;padding:10px 12px;font-weight:600;line-height:1.4}
+.gb3-panel .gb3-tip.hit{background:#12382B;border-color:var(--ok)}
+.gb3-acts{display:flex;flex-wrap:wrap;gap:10px}
+.gb3 .gb3-btn{display:grid;place-items:center;text-align:center;text-decoration:none;color:var(--t);min-height:50px;padding:8px 20px;border-radius:12px;border:2px solid var(--c);background:transparent;font-weight:700;flex:1 1 auto}
+.gb3 .gb3-btn:hover{background:var(--p2)}
+.gb3 .gb3-btn.main{background:var(--c);color:#04182B}.gb3 .gb3-btn.main:hover{background:#5AD6E8;border-color:#5AD6E8}
+.gb3-dots{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.gb3-dots button{min-height:44px;border-radius:10px;border:1px solid var(--l);background:transparent;font-weight:700;padding:0;color:var(--s)}
+.gb3-dots button:hover{background:var(--p2)}
+.gb3 .gb3-dots .wait{border-color:var(--g);color:var(--g)}
+.gb3 .gb3-dots .on{background:var(--g);border-color:var(--g);color:#1B1404}
+.gb3-eg{margin:0;font-size:.95rem;color:var(--s)}
+.gb3-list{margin:0;padding-left:1.3em;color:var(--s)}
+@media(max-width:899px){
+  .gb3-stage{width:calc(100% + 40px);margin:0 -20px;border-radius:0;aspect-ratio:auto;height:min(96vw,max(300px,100svh - 330px))}
+  .gb3-panel{padding:16px}.gb3-dots{margin:0 -8px;gap:4px}
+}
+/* a short phone: the turn buttons sit on the box, so the words under it move up */
+@media(max-width:899px) and (max-height:740px){
+  .gb3-turn{position:absolute;right:-8px;top:6px;z-index:40;gap:8px}.gb3-turn p{display:none}
+}
+@media(max-width:389px){.gb3-dots{margin:0 -15px;gap:1px}.gb3-dots button{min-height:48px}}
+@media(max-width:374px){.gb3-line{min-height:4.2em}.gb3-spot span{font-size:.85rem;gap:4px;padding:4px 7px 4px 4px}.gb3-spot i{font-size:.85rem;min-width:18px;height:18px}}
+@media(min-width:900px){
+  .gb3-app{grid-template-columns:minmax(0,1fr) 400px;gap:36px;align-items:center}
+  .gb3-stage{width:min(100%,650px,max(440px,calc((100svh - 210px)*1.04)))}
+  .gb3-panel{padding:24px}
+  .gb3-line{min-height:1.4em}
+}
+/* a phone on its side: the box on the left, the words on the right, and the box stays while the words are read */
+@media(orientation:landscape) and (max-height:500px){
+  .gb3-app{grid-template-columns:minmax(0,46fr) minmax(0,54fr);grid-template-rows:auto auto auto 1fr;gap:10px 16px;align-items:start}
+  .gb3-left{display:contents}
+  .gb3-view{grid-area:1/1/5/2;position:sticky;top:8px}
+  .gb3-stage{width:min(100%,(100svh - 16px)*1.04);height:auto;aspect-ratio:1000/960;margin:0}
+  .gb3-switch,.gb3-line,.gb3-panel{grid-column:2}.gb3-switch,.gb3-line{justify-self:center}
+  .gb3-line{min-height:0}.is-open .gb3-line{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .gb3-panel{padding:14px 16px;gap:10px}.gb3-dots{margin:0 -12px;gap:2px}
+  .gb3-spot span{font-size:.85rem;gap:4px;padding:4px 7px 4px 4px}
+  .gb3-turn{position:absolute;right:4px;top:4px;z-index:40;gap:8px}.gb3-turn p{display:none}.gb3-turn button{width:44px}
+  .gb3 .gb3-whole{left:4px;top:4px;padding:0 10px}
+}
+/* the smallest: numbers only on the glass box, because the names would cover each other */
+@media(orientation:landscape) and (max-height:500px) and (max-width:760px){.is-glass .gb3-spot em{display:none}.is-glass .gb3-spot span{padding:4px}.is-open .gb3-turn{top:auto;bottom:4px}}
+@media(prefers-reduced-motion:reduce){.gb3 *,.gb3 *::before{transition:none!important;animation:none!important}}
