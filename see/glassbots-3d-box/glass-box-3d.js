@@ -45,7 +45,7 @@
     // the stage
     var stage = el('div', 'gb3-stage'); stage.setAttribute('role', 'group');
     var pics = [el('img', 'gb3-still on'), el('img', 'gb3-still')], shown = 0, wanted = 'still-closed.webp';
-    pics.forEach(function (p) { p.alt = ''; p.width = 1000; p.height = 960; p.draggable = false; }); pics[0].src = here + wanted;
+    pics.forEach(function (p) { p.alt = ''; p.width = 1000; p.height = 960; p.draggable = false; }); pics[0].src = pics[1].src = here + wanted;
     var canvas = el('canvas'); canvas.setAttribute('aria-hidden', 'true');
     stage.append(pics[0], pics[1], canvas);
     // the dark middle can be pressed too. The keyboard has the same button in the panel, so this one is left out of the tab order.
