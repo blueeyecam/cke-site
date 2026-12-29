@@ -1,0 +1,37 @@
+/* Small additions to file.css for the article pages: tables, numbered lists, notes to copy, plain-text page names. */
+.foot .logo{display:block;line-height:0}
+.links .later{color:#d7e5ef;font-weight:600;padding:12px 0}
+.more div .later{display:block;padding:13px 0;color:var(--soft);border-top:1px solid var(--line)}
+.flinks{display:flex;flex-wrap:wrap;gap:4px 26px}
+.flinks .later{color:#d7e5ef;padding:9px 0}
+.next li .later{display:block;padding:16px 0;color:var(--soft);line-height:1.35}
+.read ol{margin-bottom:0;padding-left:1.45em}
+.read ol li::marker{color:var(--folder-back);font-weight:700}
+.read h2+*{margin-top:14px}
+.read .sources{font-size:1rem}
+.read a{overflow-wrap:break-word}
+.read blockquote p+p{margin-top:8px}
+.read table{width:100%;border-collapse:collapse;line-height:1.4}
+.read thead th{font-weight:700;border-bottom:2px solid var(--ink);padding:0 16px 10px 0;text-align:left;vertical-align:bottom}
+.read tbody th,.read tbody td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
+.read tbody th{font-weight:400}
+.read tbody td{font-weight:700}
+.read tr>:last-child{padding-right:0}
+.read td{min-width:7.5em}
+.read td+td{font-weight:400}
+.read td:has(+td){font-weight:400}
+.tip{color:var(--soft);font-size:1rem;border-top:1px solid var(--line);padding:20px 0 8px}
+@media (max-width:600px){
+  .read table,.read tbody,.read tr,.read tbody th,.read tbody td{display:block}
+  .read thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .read tr{padding:14px 0;border-bottom:1px solid var(--line)}
+  .read tbody tr:first-child{border-top:2px solid var(--ink)}
+  .read tbody th,.read tbody td{border:0;padding:0}
+  .read tbody th{font-weight:700}
+  .read tbody td{margin-top:6px;font-weight:400!important}
+  .read td::before{content:attr(data-l) ": ";color:var(--soft)}
+  .read td[data-l="Label?"]{font-weight:700!important}
+  .read td[data-l="Label?"]::before{content:"Label? "}
+}
+.band .one{text-wrap:balance}
+@media (max-width:340px){.tabline{font-size:.9rem;padding-inline:14px}}
