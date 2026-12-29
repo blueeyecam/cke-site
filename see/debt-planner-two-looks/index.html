@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Two looks</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="show.css?v=2">
+<script src="open.js?v=2" defer></script>
+</head>
+<body class="both">
+<main>
+<h1>Two looks</h1>
+<p id="line" tabindex="-1" aria-live="polite">Tap one to try it. Same screens and same sums in both. The three debts are examples.</p>
+<button type="button" id="back" class="e" hidden>Go back to the example debts</button>
+<ul>
+<li><a class="pic" href="1.html" data-example tabindex="-1" aria-hidden="true"><img src="look-1.jpg?v=2" width="585" height="1266" alt=""></a>
+<div><h2>Look 1: Steps</h2><p>What is owed comes down like stairs, month by month.</p><a class="b" href="1.html" data-example>Open look 1</a><a class="e" href="1.html" data-empty>Start look 1 empty</a></div></li>
+<li><a class="pic" href="2.html" data-example tabindex="-1" aria-hidden="true"><img src="look-2.jpg?v=2" width="585" height="1266" alt=""></a>
+<div><h2>Look 2: Thread</h2><p>Each debt is a thread. The tangle loosens until it is gone.</p><a class="b" href="2.html" data-example>Open look 2</a><a class="e" href="2.html" data-empty>Start look 2 empty</a></div></li>
+</ul>
+</main>
+<dialog aria-labelledby="ask">
+<h2 id="ask">This clears the debts you typed</h2>
+<div><button type="button" class="b" value="keep" autofocus>Keep them</button><button type="button" class="e" value="clear">Clear them</button></div>
+</dialog>
+</body>
+</html>

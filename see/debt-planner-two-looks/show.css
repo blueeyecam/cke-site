@@ -1,0 +1,27 @@
+@font-face { font-family: 'Page'; src: url('page-font.woff2') format('woff2'); font-weight: 400 900; font-display: swap; }
+.both { margin: 0; background: #f4f4f1; color: #1b1b22; font: 500 1.125rem/1.45 'Page', system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+.both *, .toall * { box-sizing: border-box; }
+.both main { max-width: 58rem; margin: auto; padding: 1.75rem 1.25rem 3.5rem; }
+.both h1 { margin: 0; font-size: 2.5rem; line-height: 1.1; font-weight: 700; letter-spacing: -0.03em; }
+.both p { margin: 0.5rem 0 0; max-width: 32em; text-wrap: pretty; }
+.both ul { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 3.5rem; }
+.both li { display: grid; gap: 1.5rem; justify-items: center; text-align: center; }
+.both .pic { display: block; width: min(17rem, 74vw); }
+.both img { display: block; width: 100%; height: auto; border-radius: 2.1rem; box-shadow: 0 0 0 0.5rem #1b1b22, 0 1.5rem 3rem -1rem rgb(27 27 34 / 0.45); }
+.both h2 { margin: 0; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
+.both li p { max-width: 19em; margin: 0.25rem auto 0; }
+.both button { font: inherit; border: 0; background: none; cursor: pointer; text-decoration: underline; }
+.both .b, .both button.b { display: grid; place-content: center; min-height: 3.5rem; margin: 1rem auto 0; max-width: 17rem; border-radius: 1.75rem; background: #1b1b22; color: #fff; font-weight: 700; text-decoration: none; }
+.both .e { display: inline-grid; place-content: center; min-height: 44px; margin-top: 0.25rem; padding: 0 0.75rem; color: inherit; }
+.both [hidden] { display: none; }
+.both #back { margin-left: -0.75rem; }
+.both #line:focus { outline: none; }
+.both dialog { width: min(21rem, calc(100vw - 2.5rem)); padding: 1.5rem; border: 0; border-radius: 1.5rem; color: inherit; text-align: center; text-wrap: balance; }
+.both dialog::backdrop { background: rgb(27 27 34 / 0.6); }
+.both dialog .b { width: 100%; }
+.both button:focus-visible,
+.both a:focus-visible, .toall:focus-visible { outline: 3px solid #1b1b22; outline-offset: 3px; }
+@media (min-width: 46em) { .both ul { grid-template-columns: 1fr 1fr; gap: 2rem; } .both main { padding-top: 3rem; } }
+/* The way back, at the foot of each look, clear of its own fixed bar. */
+.toall { display: grid; place-content: center; width: max-content; min-height: 44px; position: relative; margin: -5.5rem auto 6.5rem; padding: 0 1rem; color: inherit; }
+@media (min-width: 56em) { .toall { margin: 0 auto 2rem; } }
