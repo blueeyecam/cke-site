@@ -1,0 +1,45 @@
+/* Shared mechanics only. Every look sets its own colours, type and shapes. */
+*{box-sizing:border-box;margin:0}
+html{height:100%;-webkit-text-size-adjust:100%;color-scheme:dark}
+body{min-height:100%;-webkit-font-smoothing:antialiased;overflow:hidden;height:100vh;height:100dvh;-webkit-tap-highlight-color:transparent}
+button,a{font:inherit;color:inherit;background:none;border:0;text-decoration:none;cursor:pointer;touch-action:manipulation}
+[hidden]{display:none!important}
+h1,h2,h3,p{font-weight:inherit;font-size:inherit}
+/* The app takes the height really there. Words and buttons keep their size; the picture ([data-art]) gets what is left. */
+.app{position:relative;height:100vh;height:100dvh;max-width:430px;margin:0 auto;overflow:hidden;isolation:isolate;container-type:size;contain:layout paint;--st:max(12px,env(safe-area-inset-top));--sb:max(12px,env(safe-area-inset-bottom));--tabs:66px}
+body.bar{--bar:58px}body.bar .app{--st:58px;--sb:26px}
+@media(min-width:600px) and (min-height:560px){body{display:grid;place-items:center}.app{width:390px;height:min(844px,100vh - 56px);height:min(844px,100dvh - 56px);border-radius:46px}
+ .frame{position:fixed;left:50%;top:50%;width:412px;height:min(866px,100vh - 34px);height:min(866px,100dvh - 34px);transform:translate(-50%,-50%);border-radius:57px;pointer-events:none;background:linear-gradient(140deg,#3a4048,#14171b 30%,#0b0d10 70%,#2b3037);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.16),0 40px 90px -20px rgba(0,0,0,.7)}}
+@media not ((min-width:600px) and (min-height:560px)){.frame{display:none}}
+.screen{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;outline:0;display:flex;flex-direction:column;padding:var(--st) 20px var(--sb)}
+.screen.tabbed{padding-bottom:calc(var(--sb) + var(--tabs) + 8px)}
+.screen>*{flex:none}.screen>[data-art]{flex:1 1 auto;min-height:120px}
+.screen::-webkit-scrollbar{display:none}
+.scene{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1}
+.shade{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.top{display:flex;align-items:center;gap:10px;margin:0 -6px;min-height:48px}
+.top .priv{margin-left:auto;text-align:right;font-size:min(.8125rem,17px);line-height:1.3}
+.top .eg{font-size:min(.8125rem,17px)}
+.acts{display:grid;justify-items:center;gap:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nexts{display:grid;gap:10px}
+.tabs{position:absolute;z-index:6;left:20px;right:20px;bottom:var(--sb);display:flex}
+/* words scrolling under the tab bar fade out before they reach it */
+body:is([data-at=progress],[data-at=more]) .app::after{content:"";position:absolute;z-index:5;left:0;right:0;bottom:0;height:calc(var(--sb) + var(--tabs) + 30px);pointer-events:none;background:linear-gradient(transparent,var(--fade,#07090c) 42%)}
+body[data-at=urge] .tabs,body[data-at=price] .tabs{display:none}
+.rows{display:grid;gap:9px}.rows .row{margin:0}
+.row{display:flex;align-items:center;gap:14px;width:100%;text-align:left}.row span{flex:1;min-width:0}.row b,.row small{display:block}
+.fold{padding:4px 6px 6px 18px;margin:0;display:grid;gap:9px;list-style:none}.fold li{padding-left:18px;position:relative;font-size:1rem;line-height:1.4}.fold li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:3px;background:currentColor;opacity:.6}
+.row [data-i=next]{transition:transform .2s;flex:none}.row[aria-expanded=true] [data-i=next]{transform:rotate(90deg)}
+.sheet{position:absolute;z-index:8;left:8px;right:8px;bottom:8px;padding:18px 18px 14px;border-radius:28px}
+.sheet h2{padding-right:44px}.sheet p{margin:5px 0 14px}
+body.sheeted .acts,body.sheeted .tabs{visibility:hidden}
+.sheet .x{position:absolute;right:8px;top:8px;width:48px;height:48px;display:grid;place-items:center}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+.sb{position:absolute;top:0;left:0;right:0;height:50px;padding:17px 30px 0 36px;display:flex;justify-content:space-between;font-size:16px;font-weight:600;z-index:5;pointer-events:none;letter-spacing:0}
+.sb svg{height:13px;width:auto;margin-top:4px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cover{position:absolute;inset:0;z-index:50;display:none;border:0;width:100%}
+body.covered .cover{display:grid;place-items:center}
+:focus{outline:0}:focus-visible{outline:2px solid currentColor;outline-offset:3px}h1:focus-visible,h2:focus-visible,[tabindex="-1"]:focus-visible{outline:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Look 1: First light</title>
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+@font-face{font-family:"National Park";src:url(NationalPark.ttf);font-weight:200 800}
+@font-face{font-family:Hanken;src:url(HankenGrotesk.ttf);font-weight:100 900}
+:root{--ink:#0a111b;--text:#f3f6f8;--soft:#c3d0db;--amber:#ffb866;--line:rgba(200,222,240,.17);--fade:#0a111b}
+body{background:radial-gradient(circle at 50% 30%,#1b2634,#0a0f16 70%);color:var(--text);font:400 1.0625rem/1.45 Hanken,sans-serif}
+.app{background:var(--ink)}
+.lamps{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.rb{min-width:48px;height:48px;border-radius:24px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 13px;font-size:min(.9375rem,19px);font-weight:550;background:rgba(12,21,33,.5);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(14px)}
+.rb svg.i{width:22px;height:22px}.eg,.priv{color:#d5dfe7}
+.cnt{margin:max(10px,1.6cqh) 2px 0}.cnt h1{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:flex-end}
+.num{font:600 clamp(92px,min(33cqw,19cqh),138px)/.76 "National Park";letter-spacing:-.045em;font-variant-numeric:lining-nums}
+.cnt h1 p{font-weight:600;font-size:1.1875rem;line-height:1.22}.cnt small{display:block;font-weight:550;font-size:1rem;line-height:1.35;color:#e6eef3;margin-top:13px;min-height:1.35em}
+.cnt{text-shadow:0 1px 12px rgba(8,14,22,.75)}
+.go{width:100%;min-height:64px;border-radius:33px;font:700 min(1.25rem,28px)/1.2 "National Park";color:#241204;display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 22px;background:linear-gradient(180deg,#ffd79c,#ffb75f 52%,#f59b3e);box-shadow:inset 0 1.500px 0 #ffedcd,inset 0 -2px 2px rgba(140,62,4,.35),0 14px 40px -8px rgba(255,150,50,.5)}
+.go:active{transform:scale(.985)}.go svg.i{width:27px;height:27px}
+.lnk{min-height:46px;padding:0 20px;font-weight:600;font-size:min(1.0625rem,26px);text-shadow:0 1px 8px #0a111b}
+.tabs{padding:5px;border-radius:34px;background:rgba(13,22,34,.80);backdrop-filter:blur(22px) saturate(1.3);box-shadow:inset 0 0 0 1px var(--line),0 14px 30px -8px rgba(0,4,10,.7)}
+.tabs button{flex:1;min-height:56px;border-radius:29px;display:grid;justify-items:center;align-content:center;gap:3px;font-size:min(.75rem,17px);font-weight:550;color:var(--soft)}
+.tabs [aria-current]{background:rgba(255,184,102,.15);color:#ffcf95}
+.say{text-align:center;margin-top:max(8px,1.4cqh);text-shadow:0 1px 10px #0a111b}.say h1{font-size:min(1.0625rem,25px);line-height:1.35;font-weight:500;min-height:2.7em;display:grid;place-content:center}
+.say .b{font:600 min(2.5rem,50px)/1.05 "National Park";letter-spacing:-.025em;margin-top:max(2px,.8cqh)}.say .s{margin-top:4px;font-size:min(1rem,24px);line-height:1.35}
+.clk{text-align:center;margin-bottom:max(12px,2cqh);text-shadow:0 1px 10px #0a111b}.clock{font:600 min(1.625rem,34px)/1 "National Park";font-variant-numeric:tabular-nums}
+.pbar{height:6px;border-radius:3px;background:rgba(214,230,242,.25);margin:9px auto 0;width:200px;overflow:hidden}.pbar i{display:block;height:100%;border-radius:3px;background:var(--amber);width:calc(var(--gone,0)*100%);min-width:6px}
+.gs{min-height:54px;border-radius:29px;background:rgba(12,21,33,.62);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px var(--line);display:flex;align-items:center;justify-content:center;gap:9px;font-weight:600;font-size:min(1.0625rem,21px);line-height:1.15;padding:8px 10px}
+.hd{margin-top:max(12px,2cqh)}.hd h1{font:600 2.125rem/1.08 "National Park";letter-spacing:-.025em}.hd .lead{color:#d5dfe7;margin-top:8px;max-width:23em}
+[data-screen=progress]>[data-art]{min-height:min(270px,42cqh)}
+.foot{padding-top:14px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.875rem;margin-bottom:12px}.key span{display:flex;gap:9px;align-items:center}.key i{width:11px;height:11px;border-radius:50%;background:#fff0d2;box-shadow:0 0 0 3px rgba(255,160,70,.55)}.key span:nth-child(2) i{background:#0d141d;box-shadow:inset 0 0 0 2px #cfe0ee}.key span:nth-child(3) i{width:26px;height:4px;border-radius:2px;background:linear-gradient(90deg,rgba(255,176,90,.2),#ffb866);box-shadow:none}
+.row{min-height:64px;padding:10px 18px;border-radius:22px;background:rgba(13,22,34,.86);box-shadow:inset 0 0 0 1px var(--line)}
+.row b{font-weight:650}.row small{font-size:.9375rem;line-height:1.35;color:var(--soft)}.row svg.i{color:#ffcf95}
+[data-screen=more]>.hd{margin-bottom:14px}.fold li{color:#dfe8ee}
+.pr h1{font:600 clamp(48px,16cqw,64px)/.95 "National Park";letter-spacing:-.04em}.pr h1+p{font-size:1.1875rem;font-weight:550;margin:6px 0 max(12px,1.8cqh)}
+.pr ul{list-style:none;padding:0;display:grid;gap:max(8px,1.2cqh);margin-bottom:max(12px,1.8cqh)}.pr li{display:flex;gap:14px;align-items:center;line-height:1.3;font-weight:550}.pr li svg.i{color:var(--amber)}
+.pr .free{font-size:.9375rem;line-height:1.4;color:var(--soft);padding-top:12px;border-top:1px solid var(--line)}.pr .pv{font-size:.9375rem;font-weight:600;margin:8px 0 12px}
+.pr{display:grid}.pr .lnk{justify-self:center}
+.sheet{background:#15212f;box-shadow:inset 0 0 0 1px rgba(200,222,240,.2),0 -10px 40px rgba(4,8,14,.6)}.sheet h2{font:650 1.25rem/1.2 "National Park"}.sheet p{color:#d5dfe7;font-size:1rem;line-height:1.4}
+.sheet .go{min-height:54px;font-size:min(1.125rem,24px);padding:8px 10px}.sheet .gs{background:rgba(214,230,242,.09)}
+.cover{background:#141d29}.cover p{color:var(--soft)}
+@container (max-width:350px){body[data-digits="3"] .num{font-size:82px}.cnt h1{gap:6px 12px}.pr li,.row small,.hd .lead,.cnt small{font-size:.9375rem}.sheet h2{font-size:1.1875rem}.pr li{gap:10px}}
+/* shades sit where the words are, wherever that is on this phone */
+[data-screen=home] .shade{background:linear-gradient(rgba(8,14,22,.50),rgba(8,14,22,.46) calc(var(--ft) - 6px),transparent calc(var(--ft) + 60px),transparent calc(var(--fb) - 20px),rgba(8,14,22,.72) calc(var(--fb) + 70px))}
+[data-screen=urge] .shade{background:linear-gradient(rgba(8,14,22,.74),rgba(8,14,22,.62) calc(var(--ft) - 20px),transparent calc(var(--ft) + 40px),transparent calc(var(--fb) - 60px),rgba(8,14,22,.60) calc(var(--fb) + 6px),rgba(8,14,22,.62) calc(var(--fb) + 60px),rgba(8,14,22,.85))}
+[data-screen=progress] .shade{position:absolute;background:linear-gradient(rgba(10,17,27,.95) calc(var(--ft) - 40px),transparent calc(var(--ft) + 36px),transparent calc(var(--fb) - 46px),rgba(10,17,27,.93) calc(var(--fb) + 6px))}
+[data-screen=price] .shade{position:absolute;background:linear-gradient(rgba(10,17,27,.45),transparent 90px,transparent calc(var(--fb) - 70px),rgba(10,17,27,.86) calc(var(--fb) + 10px),rgba(10,17,27,.97) calc(var(--fb) + 130px))}
+[data-screen=more] .shade{background:linear-gradient(rgba(10,17,27,.80),rgba(10,17,27,.95) 40%)}
+/* the same picture, still, for a phone without WebGL */
+body.no-gl[data-at=home] .scene{background:url(1-home.jpg) center/cover}body.no-gl[data-at=urge] .scene{background:url(1-urge.jpg) center/cover}body.no-gl[data-at=progress] .scene{background:url(1-progress.jpg) center/cover}body.no-gl:is([data-at=price],[data-at=more]) .scene{background:url(1-price.jpg) center/cover}
+</style></head><body>
+<div class="frame" aria-hidden="true"></div>
+<div class="app">
+<canvas class="scene" aria-hidden="true"></canvas><canvas class="lamps" aria-hidden="true"></canvas><div data-sb></div>
+<main>
+<section class="screen tabbed" data-screen="home"><div class="shade"></div>
+ <div class="top"><button class="rb" data-hide data-i="hide">Hide</button><span class="eg">Example</span><p class="priv">No account.<br>Stays on this phone.</p></div>
+ <div class="cnt" tabindex="-1" data-focus><h1><span class="num" data-v="clear"></span><p>clear <span data-pl="clear|day|days"></span><br><span data-outof></span></p></h1><small data-runline aria-live="polite"></small></div>
+ <div data-art></div>
+ <div class="acts"><button class="go" data-go="urge" data-i="lamp">Ride out an urge</button><button class="lnk" data-slip>I slipped</button></div>
+</section>
+<section class="screen" data-screen="urge" hidden><div class="shade"></div>
+ <div class="top"><button class="rb" data-go="home" data-i="close" aria-label="Stop and go home"></button><span class="eg">Example</span><button class="rb" style="margin-left:auto" data-hide data-i="hide">Hide</button></div>
+ <div class="say"><h1 tabindex="-1" data-focus data-noteline data-ask="You only have to do ten minutes.">You only have to do ten minutes.</h1><p class="b" data-breath>Slowly in</p><p class="s" data-pace="Follow the light, four up, six down.">Follow the light, four up, six down.</p></div>
+ <div data-art></div>
+ <div class="clk"><p class="clock"><span data-left>10:00</span> left</p><div class="pbar" aria-hidden="true"><i></i></div></div>
+ <div class="nexts"><div class="two"><button class="gs" data-i="voice" data-note="In the finished app this plays your own voice note.">My voice note</button><button class="gs" data-i="ways" data-note="In the finished app this shows the one thing you chose to do, such as a walk.">My move</button></div><button class="go" data-go="home" data-passed>It passed</button></div>
+</section>
+<section class="screen tabbed" data-screen="progress" hidden><div class="shade"></div>
+ <div class="top"><button class="rb" data-hide data-i="hide">Hide</button><span class="eg">Example</span><p class="priv">No account.<br>Stays on this phone.</p></div>
+ <div class="hd"><h1 tabindex="-1" data-focus><span data-v="clear"></span> <span data-pl="clear|lamp|lamps"></span> lit <span data-outof style="white-space:nowrap"></span></h1><p class="lead" data-lead></p></div>
+ <div data-art></div>
+ <div class="foot"><div class="key"><span><i></i>Clear day</span><span><i></i>Slip</span><span data-older hidden><i></i>Older days</span></div><button class="row" data-go="price" data-i="patterns"><span><b>Your patterns</b><small>Hours, places and moods</small></span><i data-i="lock"></i></button></div>
+</section>
+<section class="screen tabbed" data-screen="more" hidden><div class="shade"></div>
+ <div class="top"><button class="rb" data-hide data-i="hide">Hide</button><span class="eg">Example</span><p class="priv">No account.<br>Stays on this phone.</p></div>
+ <div class="hd"><h1 tabindex="-1" data-focus>More</h1></div>
+ <div class="rows">
+ <button class="row" data-i="lock" data-note="In the finished app this turns the lock on."><span><b>Lock</b><small data-noteline>Open with your face, finger or a code</small></span></button>
+ <button class="row" data-i="save" data-note="In the finished app this saves the file where you choose."><span><b>Back-up</b><small data-noteline>A file that only you hold</small></span></button>
+ <button class="row" data-i="bin" data-note="In the finished app this asks once, then wipes it all."><span><b>Delete everything</b><small data-noteline>Nobody else has a copy</small></span></button>
+ <button class="row" data-i="how" data-fold aria-expanded="false" aria-controls="how"><span><b>How it works</b><small>The whole app in five lines</small></span><i data-i="next"></i></button>
+ <ul class="fold" id="how" hidden><li>Each clear day adds one to your count.</li><li>A slip is marked on its own day. The days before it stay.</li><li>When an urge comes, press the big button and stay for ten minutes.</li><li>What you write stays on this phone.</li><li>For adults. This is not medical care.</li></ul>
+ <button class="row" data-go="price" data-i="unlock"><span><b>Unlock everything</b><small>US$29.99 once, the only price</small></span><i data-i="next"></i></button>
+ <a class="row" href="index.html" data-i="homepass"><span><b>Back to the three looks</b><small>Only in this sample</small></span></a>
+ </div>
+</section>
+<section class="screen" data-screen="price" hidden><div class="shade"></div>
+ <div class="top"><button class="rb" data-go="back" data-i="close" aria-label="Close"></button></div>
+ <div data-art></div>
+ <div class="pr"><h1 tabindex="-1" data-focus>US$29.99</h1><p>Once. That is the only price.</p>
+ <ul><li data-i="patterns">Your patterns: hours, places and moods</li><li data-i="plan">The 28 day plan, one short page a day</li><li data-i="ways">Six more ways through the ten minutes</li><li data-i="voice">Five voice notes instead of one</li></ul>
+ <p class="free">Free for good: day count, urge button, slip step, one voice note, lock, back-up, delete everything.</p><p class="pv" data-noteline>No account. Stays on this phone.</p>
+ <button class="go" data-note="This is a sample, so nothing is charged.">Unlock it all, once</button><button class="lnk" data-note="In the finished app this brings back what you paid for.">Already paid? Restore</button></div>
+</section>
+</main>
+<nav class="tabs" aria-label="Main"><button data-tab="home" data-go="home" data-i="homepass">Home</button><button data-tab="progress" data-go="progress" data-i="trail">Progress</button><button data-tab="more" data-go="more" data-i="more">More</button></nav>
+<div class="sheet" role="dialog" aria-labelledby="sh" hidden><h2 id="sh" tabindex="-1">Logged. Nothing else is lost.</h2><button class="x" data-shut data-i="close" aria-label="Close"></button><p>Put the phone down and get a glass of water.</p><div class="two"><button class="go" data-go="urge">Ten minutes</button><button class="gs" data-slip data-i="undo">Undo</button></div></div>
+<button class="cover" data-hide><p>Tap to come back</p></button>
+</div>
+<script src="icons.js?v=2"></script><script src="core.js?v=2"></script><script src="1-lantern.js?v=2"></script><script src="1-pass.js?v=2"></script>
+</body></html>

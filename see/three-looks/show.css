@@ -1,0 +1,8 @@
+@font-face{font-family:Hanken;src:url(HankenGrotesk.ttf);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0}body{background:#0b0e12;color:#f1f4f6;font:500 1.0625rem/1.45 Hanken,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+main{max-width:1120px;margin:auto;padding:28px 20px 56px}h1{font-size:2.25rem;line-height:1.1;font-weight:650;letter-spacing:-.03em}.in{color:#c3ccd3;margin-top:8px;max-width:30em}
+ul{list-style:none;padding:0;margin-top:26px;display:grid;gap:44px}li{display:grid;gap:18px;justify-items:center;text-align:center}
+.pic{display:block;width:min(270px,76vw)}img{display:block;width:100%;height:auto;border-radius:34px;box-shadow:0 0 0 1px #37414a,0 0 0 7px #12171c,0 0 0 8px #2b343c}
+h2{font-size:1.25rem;font-weight:650;letter-spacing:-.01em}p{text-wrap:balance}li p{color:#c3ccd3;max-width:19em;margin:2px auto 0}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;min-width:220px;padding:10px 26px;margin-top:14px;border-radius:27px;background:#f1f4f6;color:#0b0e12;font-weight:700;text-decoration:none}.b:focus-visible{outline:3px solid #ffb866;outline-offset:3px}
+@media(min-width:860px){ul{grid-template-columns:repeat(3,1fr);gap:28px}main{padding-top:48px}}

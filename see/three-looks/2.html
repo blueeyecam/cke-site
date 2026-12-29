@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Look 2: Swell</title>
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+@font-face{font-family:Archivo;src:url(Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+:root{--ink:#050d11;--text:#eef5f3;--soft:#b9cbca;--pearl:#e9f1ee;--line:rgba(214,235,233,.16);--fade:#050f14}
+body{background:radial-gradient(circle at 50% 30%,#12292f,#040a0d 70%);color:var(--text);font:400 1.0625rem/1.45 Archivo,sans-serif}
+.app{background:var(--ink)}
+.rb{min-width:48px;height:48px;border-radius:24px;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:rgba(6,18,23,.42);box-shadow:inset 0 0 0 1px var(--line);backdrop-filter:blur(14px);padding:0 12px;font-size:min(.9375rem,19px);font-weight:500}
+.rb svg.i{width:22px;height:22px}.eg,.priv{color:#c6d5d4}
+.big{font-weight:260;font-stretch:125%;letter-spacing:-.045em;line-height:.70;font-variant-numeric:lining-nums tabular-nums;text-align:center;white-space:nowrap;transform:translateY(var(--ride,0px))}
+.num{font-size:clamp(96px,min(42cqw,22cqh),166px)}
+.wet{flex:0 1 auto!important;height:clamp(30px,11.5cqh,98px)}
+.under{position:relative;text-align:center;text-shadow:0 1px 10px #041015,0 0 22px #041015}
+.under::before{content:"";position:absolute;z-index:-1;inset:-30px -6px -26px;background:radial-gradient(closest-side,rgba(4,16,21,.88),rgba(4,16,21,.70) 60%,transparent)}
+.under p{font-size:min(1.1875rem,26px);line-height:1.35;font-weight:550}.under small{display:block;font-size:min(1rem,23px);line-height:1.35;color:#dde8e6;margin-top:2px;min-height:1.35em}
+.acts{padding-top:max(12px,2.4cqh)}
+.go{width:100%;min-height:64px;border-radius:34px;color:#071318;font-weight:620;font-stretch:112%;font-size:min(1.1875rem,26px);line-height:1.2;display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 20px;
+ background:linear-gradient(180deg,#ffffff,#dbe7e5 55%,#b9cdcc);box-shadow:inset 0 1.500px 0 #fff,inset 0 -2px 3px rgba(20,60,66,.35),0 18px 34px -10px rgba(0,8,12,.8)}
+.go:active{transform:scale(.985)}.go svg.i{width:28px;height:28px}
+.lnk{min-height:46px;padding:0 20px;font-weight:500;font-size:min(1.0625rem,26px);text-shadow:0 1px 8px rgba(0,8,12,.8)}
+.tabs{padding:5px;border-radius:36px;background:rgba(7,20,25,.78);backdrop-filter:blur(22px) saturate(1.4);box-shadow:inset 0 0 0 1px var(--line),0 14px 30px -8px rgba(0,5,8,.7)}
+.tabs button{flex:1;min-height:56px;border-radius:30px;display:grid;justify-items:center;align-content:center;gap:3px;font-size:min(.75rem,17px);font-weight:500;color:var(--soft)}
+.tabs [aria-current]{background:rgba(214,235,233,.14);color:#fff}
+.say{text-align:center;margin-top:max(6px,1.2cqh)}.say h1{font-size:min(1.0625rem,25px);line-height:1.35;font-weight:450;min-height:2.7em;display:grid;place-content:center}
+[data-screen=urge]>[data-art]{min-height:80px}
+.clock{font-size:clamp(68px,min(27cqw,14cqh),104px)}
+.breath{padding-bottom:max(12px,2.4cqh)}.breath p{font-size:min(2.125rem,44px);line-height:1.1;font-weight:400;font-stretch:125%;letter-spacing:-.03em}.breath small{margin-top:5px;color:var(--text)}
+[data-screen=urge] .wet{height:clamp(26px,9cqh,84px)}
+.gl{min-height:54px;border-radius:30px;background:rgba(6,20,25,.6);backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px var(--line),inset 0 1px 0 rgba(230,248,246,.2);display:flex;align-items:center;justify-content:center;gap:9px;font-weight:550;font-size:min(1.0625rem,21px);line-height:1.15;padding:8px 10px}
+.hd{margin-top:max(12px,2cqh)}.hd h1{font-size:2rem;line-height:1.08;font-weight:320;font-stretch:125%;letter-spacing:-.035em;text-wrap:balance}.hd .lead{color:#cfdddb;margin-top:8px;max-width:23em}
+.sea{position:relative;margin:4px -20px 0}.sea svg{display:block;width:100%;height:auto}
+.wk{position:absolute;left:20px;font-size:.8125rem;color:var(--soft);transform:translateY(-100%)}
+.all{min-height:46px;padding:0 18px;border-radius:23px;box-shadow:inset 0 0 0 1px var(--line);font-weight:550;font-size:1rem;align-self:flex-start;margin:6px 0 4px}
+.key{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:.875rem;color:var(--soft);margin-top:6px}.key span{display:flex;gap:8px;align-items:center}.key svg{width:26px;height:14px}
+.fact{display:grid;grid-template-columns:auto 1fr;gap:0 16px;align-items:center;margin:16px 0 18px;padding-top:16px;border-top:1px solid var(--line)}
+.fact b{font-size:2.75rem;font-weight:260;font-stretch:125%;letter-spacing:-.04em;line-height:1}.fact p{color:var(--soft)}
+.row{min-height:64px;padding:10px 18px;border-radius:22px;background:rgba(20,40,46,.86);box-shadow:inset 0 0 0 1px var(--line)}.row b{font-weight:600}.row small{font-size:.9375rem;line-height:1.35;color:var(--soft)}.row svg.i{color:var(--pearl)}
+[data-screen=more]>.hd{margin-bottom:14px}.fold li{color:#dbe7e5}
+.amt{font-size:clamp(52px,17.4cqw,68px)}.pr{display:grid;margin-top:clamp(22px,4cqh,40px)}.pr h1{position:relative;font-size:1.1875rem;font-weight:600;text-align:center;margin:0 0 max(12px,2cqh);text-shadow:0 1px 6px #041015,0 0 16px #041015}.pr h1::before{content:"";position:absolute;z-index:-1;inset:-12px 0;background:radial-gradient(closest-side,rgba(4,16,21,.9),rgba(4,16,21,.7) 65%,transparent)}
+.pr ul{list-style:none;padding:0;display:grid;gap:max(8px,1.2cqh);margin-bottom:max(12px,1.8cqh)}.pr li{display:flex;gap:14px;align-items:center;font-size:1rem;line-height:1.3;font-weight:500}.pr li svg.i{color:var(--pearl)}
+.pr .free{font-size:.9375rem;line-height:1.4;color:var(--soft);padding-top:12px;border-top:1px solid var(--line)}.pr .pv{font-size:.9375rem;font-weight:600;margin:8px 0 12px}.pr .lnk{justify-self:center}
+.sheet{background:#12252b;box-shadow:inset 0 0 0 1px rgba(214,235,233,.2),0 -10px 40px rgba(0,6,9,.6)}.sheet h2{font-size:1.1875rem;font-weight:620;line-height:1.25}.sheet p{color:#d3e0de;font-size:1rem;line-height:1.4}
+.sheet .go{min-height:54px;font-size:min(1.0625rem,24px);padding:8px 10px}
+.cover{background:#0d1a1f}.cover p{color:var(--soft)}
+@container (max-width:350px){.pr li,.row small,.hd .lead,.under small{font-size:.9375rem}.pr li{gap:10px}.hd h1{font-size:1.75rem}}
+[data-screen=home] .shade{background:linear-gradient(transparent calc(var(--fb) + 40cqw),rgba(4,14,19,.55) calc(var(--fb) + 60cqw))}
+[data-screen=urge] .shade{background:linear-gradient(rgba(5,13,17,.35),transparent 45%,rgba(5,13,17,.55))}
+[data-screen=price] .shade{position:absolute;background:linear-gradient(transparent calc(var(--hz)*1px + 8px),rgba(5,13,17,.80) calc(var(--hz)*1px + 60px),rgba(5,13,17,.96) calc(var(--hz)*1px + 150px),#050d11)}
+:is([data-screen=progress],[data-screen=more]) .shade{background:linear-gradient(#071920,#050f14 40%)}
+/* the same picture, still, for a phone without WebGL */
+body.no-gl[data-at=home] .scene{background:url(2-home.jpg) center/cover}body.no-gl[data-at=urge] .scene{background:url(2-urge.jpg) center/cover}body.no-gl[data-at=price] .scene{background:url(2-price.jpg) center/cover}
+</style></head><body>
+<div class="frame" aria-hidden="true"></div>
+<div class="app">
+<canvas class="scene" aria-hidden="true"></canvas><div data-sb></div>
+<main>
+<section class="screen tabbed" data-screen="home"><div class="shade"></div>
+ <div class="top"><button class="rb" data-hide data-i="hide">Hide</button><span class="eg">Example</span><p class="priv">No account.<br>Stays on this phone.</p></div>
+ <div data-art></div>
+ <div class="big num" aria-hidden="true"><span data-stand data-v="clear"></span></div><div class="wet"></div>
+ <div class="under" tabindex="-1" data-focus><h1 class="vh"><span data-v="clear"></span> clear <span data-pl="clear|day|days"></span> <span data-outof></span></h1><p aria-hidden="true">clear <span data-pl="clear|day|days"></span> <span data-outof></span></p><small data-runline aria-live="polite"></small></div>
+ <div class="acts"><button class="go" data-go="urge" data-i="swell">Ride out an urge</button><button class="lnk" data-slip>I slipped</button></div>
+</section>
+<section class="screen" data-screen="urge" hidden><div class="shade"></div>
+ <div class="top"><button class="rb" data-go="home" data-i="close" aria-label="Stop and go home"></button><span class="eg">Example</span><button class="rb" style="margin-left:auto" data-hide data-i="hide">Hide</button></div>
+ <div class="say"><h1 tabindex="-1" data-focus data-noteline data-ask="You only have to do ten minutes.">You only have to do ten minutes.</h1></div>
+ <div data-art></div>
+ <p class="big clock"><span class="vh">Time left </span><span data-stand data-left>10:00</span></p><div class="wet"></div>
+ <div class="under breath"><p data-breath>Slowly in</p><small data-pace="Rise with the water, four up, six down.">Rise with the water, four up, six down.</small></div>
+ <div class="nexts"><div class="two"><button class="gl" data-i="voice" data-note="In the finished app this plays your own voice note.">My voice note</button><button class="gl" data-i="ways" data-note="In the finished app this shows the one thing you chose to do, such as a walk.">My move</button></div><button class="go" data-go="home" data-passed>It passed</button></div>
+</section>
+<section class="screen tabbed" data-screen="progress" hidden><div class="shade"></div>
+ <div class="top"><button class="rb" data-hide data-i="hide">Hide</button><span class="eg">Example</span><p class="priv">No account.<br>Stays on this phone.</p></div>
+ <div class="hd"><h1 tabindex="-1" data-focus><span data-v="clear"></span> clear <span data-pl="clear|day|days"></span> <span data-outof style="white-space:nowrap"></span></h1><p class="lead" data-lead></p></div>
+ <button class="all" data-all hidden></button>
+ <div class="sea" id="sea"></div>
+ <div class="key"><span><svg viewBox="0 0 26 14"><path d="M0 11c7 0 6-8 13-8s6 8 13 8" fill="none" stroke="#e9f1ee" stroke-width="1.800"/></svg>An urge that passed</span><span><svg viewBox="0 0 26 14"><path d="M0 11h8M18 11h8" stroke="#e9f1ee" stroke-width="1.800"/><circle cx="13" cy="11" r="3" fill="none" stroke="#e9f1ee" stroke-width="1.700"/></svg>A slip</span></div>
+ <div class="fact"><b data-v="urges"></b><p><span data-pl="urges|urge|urges"></span> ridden out<br>since you started</p></div>
+ <button class="row" data-go="price" data-i="patterns"><span><b>Your patterns</b><small>Hours, places and moods</small></span><i data-i="lock"></i></button>
+</section>
+<section class="screen tabbed" data-screen="more" hidden><div class="shade"></div>
+ <div class="top"><button class="rb" data-hide data-i="hide">Hide</button><span class="eg">Example</span><p class="priv">No account.<br>Stays on this phone.</p></div>
+ <div class="hd"><h1 tabindex="-1" data-focus>More</h1></div>
+ <div class="rows">
+ <button class="row" data-i="lock" data-note="In the finished app this turns the lock on."><span><b>Lock</b><small data-noteline>Open with your face, finger or a code</small></span></button>
+ <button class="row" data-i="save" data-note="In the finished app this saves the file where you choose."><span><b>Back-up</b><small data-noteline>A file that only you hold</small></span></button>
+ <button class="row" data-i="bin" data-note="In the finished app this asks once, then wipes it all."><span><b>Delete everything</b><small data-noteline>Nobody else has a copy</small></span></button>
+ <button class="row" data-i="how" data-fold aria-expanded="false" aria-controls="how"><span><b>How it works</b><small>The whole app in five lines</small></span><i data-i="next"></i></button>
+ <ul class="fold" id="how" hidden><li>Each clear day adds one to your count.</li><li>A slip is marked on its own day. The days before it stay.</li><li>When an urge comes, press the big button and stay for ten minutes.</li><li>What you write stays on this phone.</li><li>For adults. This is not medical care.</li></ul>
+ <button class="row" data-go="price" data-i="unlock"><span><b>Unlock everything</b><small>US$29.99 once, the only price</small></span><i data-i="next"></i></button>
+ <a class="row" href="index.html" data-i="homesea"><span><b>Back to the three looks</b><small>Only in this sample</small></span></a>
+ </div>
+</section>
+<section class="screen" data-screen="price" hidden><div class="shade"></div>
+ <div class="top"><button class="rb" data-go="back" data-i="close" aria-label="Close"></button></div>
+ <div data-art></div>
+ <div class="big amt" aria-hidden="true"><span data-stand>US$29.99</span></div>
+ <div class="pr"><h1 tabindex="-1" data-focus><span class="vh">US$29.99. </span>Once. That is the only price.</h1>
+ <ul><li data-i="patterns">Your patterns: hours, places and moods</li><li data-i="plan">The 28 day plan, one short page a day</li><li data-i="ways">Six more ways through the ten minutes</li><li data-i="voice">Five voice notes instead of one</li></ul>
+ <p class="free">Free for good: day count, urge button, slip step, one voice note, lock, back-up, delete everything.</p><p class="pv" data-noteline>No account. Stays on this phone.</p>
+ <button class="go" data-note="This is a sample, so nothing is charged.">Unlock it all, once</button><button class="lnk" data-note="In the finished app this brings back what you paid for.">Already paid? Restore</button></div>
+</section>
+</main>
+<nav class="tabs" aria-label="Main"><button data-tab="home" data-go="home" data-i="homesea">Home</button><button data-tab="progress" data-go="progress" data-i="lines">Progress</button><button data-tab="more" data-go="more" data-i="more">More</button></nav>
+<div class="sheet" role="dialog" aria-labelledby="sh" hidden><h2 id="sh" tabindex="-1">Logged. Nothing else is lost.</h2><button class="x" data-shut data-i="close" aria-label="Close"></button><p>Put the phone down and get a glass of water.</p><div class="two"><button class="go" data-go="urge">Ten minutes</button><button class="gl" data-slip data-i="undo">Undo</button></div></div>
+<button class="cover" data-hide><p>Tap to come back</p></button>
+</div>
+<script src="icons.js?v=2"></script><script src="core.js?v=2"></script><script src="2-sea.js?v=2"></script>
+</body></html>
