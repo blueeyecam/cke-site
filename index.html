@@ -1,22 +1,56 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>CK Enterprises</title>
+<title>Websites and Automation for Small Business | CK Enterprises</title>
 <link rel="icon" type="image/png" href="/brand/ck-mark-1.png">
 <script defer src="https://analytics.apps.camkarlenterprises.com/script.js?siteId=645f6d1b-0515-4bb4-bad0-04b559c14074"></script>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="CK Enterprises. Websites, online listings and custom automation for small business.">
+<meta name="description" content="CK Enterprises builds websites, puts online listings right and sets up custom automation for tradies and small businesses across Australia. Free website review.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://camkarlenterprises.com/">
-<meta property="og:title" content="CK Enterprises">
-<meta property="og:description" content="Websites, online listings and custom automation for small business.">
+<meta property="og:site_name" content="CK Enterprises">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Websites and automation for small business">
+<meta property="og:description" content="CK Enterprises builds websites, puts online listings right and sets up custom automation for tradies and small businesses across Australia. Free website review.">
 <meta property="og:image" content="https://camkarlenterprises.com/assets/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="canonical" href="https://camkarlenterprises.com/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": ["Organization", "OnlineBusiness"],
+   "@id": "https://camkarlenterprises.com/#org",
+   "name": "CK Enterprises",
+   "alternateName": "Cam Karl Enterprises",
+   "url": "https://camkarlenterprises.com/",
+   "logo": "https://camkarlenterprises.com/brand/ck-mark-1.png",
+   "image": "https://camkarlenterprises.com/assets/share.jpg",
+   "description": "Websites, online listings and custom automation for tradies and small businesses across Australia. Online only.",
+   "email": "admin@camkarlenterprises.com",
+   "founder": {"@type": "Person", "name": "Cam Jones"},
+   "areaServed": {"@type": "Country", "name": "Australia"},
+   "identifier": {"@type": "PropertyValue", "propertyID": "ABN", "value": "67262859533"}
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://camkarlenterprises.com/#website",
+   "url": "https://camkarlenterprises.com/",
+   "name": "CK Enterprises",
+   "inLanguage": "en-AU",
+   "publisher": {"@id": "https://camkarlenterprises.com/#org"}
+  }
+ ]
+}
+</script>
 <style>
+@font-face{font-family:"Sora";src:url(/assets/fonts/sora.woff2) format("woff2");font-weight:100 800;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/assets/fonts/plexmono-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(/assets/fonts/plexmono-500.woff2) format("woff2");font-weight:500;font-display:swap}
 :root{
   color-scheme:light;
   --bg:#f4f1ea; --card:#fbf9f4; --card2:#efebe1; --line:#dcd4c5; --line2:#c9bfab;
@@ -44,7 +78,17 @@ nav a{text-decoration:none;font-size:14px;padding:12px 12px;color:var(--muted)}
 nav a:hover{color:var(--txt)}
 nav a.pill{color:var(--bg);background:var(--txt);border-radius:999px;padding:10px 18px;font-weight:600}
 nav a.pill:hover{color:var(--bg)}
-@media(max-width:560px){nav a:not(.pill){display:none}}
+header .mark,nav a{white-space:nowrap}
+.menu{display:none;position:relative}
+.menu summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--txt);color:var(--bg);font-size:14px;font-weight:600;cursor:pointer;list-style:none}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.menu[open] summary::after{margin-top:4px;transform:rotate(225deg)}
+.menu div{position:absolute;right:0;top:calc(100% + 10px);width:min(280px,calc(100vw - 40px));padding:6px 20px;border:1px solid var(--line2);border-radius:18px;background:var(--card);box-shadow:0 18px 40px rgba(34,37,40,.14)}
+.menu div a{display:block;padding:13px 0;font-size:16px;font-weight:600;text-decoration:none}
+.menu div a+a{border-top:1px solid var(--line)}
+.menu a[aria-current]{text-decoration:underline;text-decoration-color:var(--ember);text-decoration-thickness:2px;text-underline-offset:4px}
+@media(max-width:560px){nav{display:none}.menu{display:block}}
 
 /* hero */
 .hero{padding-top:calc(64px + env(safe-area-inset-top,0px))}
@@ -80,7 +124,7 @@ section{padding-block:96px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media(max-width:760px){.grid{grid-template-columns:1fr}}
 .v{position:relative;display:flex;flex-direction:column;gap:14px;min-width:0;padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--card);text-decoration:none;overflow:hidden;transition:border-color .3s,transform .3s}
-.v:hover{border-color:var(--txt);transform:translateY(-3px)}
+a.v:hover{border-color:var(--txt);transform:translateY(-3px)}
 .v .top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .dot{display:inline-flex;align-items:center;gap:8px}
 .dot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ember)}
@@ -100,6 +144,11 @@ section{padding-block:96px}
 @media(max-width:760px){.how{grid-template-columns:1fr}.how div,.how div+div{border-right:0;border-bottom:1px solid var(--line);padding:24px 0}}
 
 
+
+.how .more{display:inline-block;margin-top:8px;padding-block:8px;font-size:15px;font-weight:600;text-decoration-color:var(--ember);text-decoration-thickness:2px;text-underline-offset:4px}
+.free{margin:34px 0 0;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--muted)}
+.free b{color:var(--txt);font-weight:600}
+.free a{color:var(--txt);font-weight:600;display:inline-block;padding-block:4px;text-decoration-color:var(--ember);text-decoration-thickness:2px;text-underline-offset:4px}
 
 /* card */
 .cardsec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
@@ -125,13 +174,16 @@ section{padding-block:96px}
 .addr{font-family:var(--mono);font-size:clamp(14px,3.9vw,17px);padding:14px 18px;border:1px dashed var(--line2);border-radius:14px;background:var(--card);color:var(--txt);text-decoration:none;overflow-wrap:anywhere;min-width:0}
 
 footer{border-top:1px solid var(--line2);padding-block:34px calc(34px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:13.5px}
+footer a{display:inline-block;padding:10px 0;margin-block:-10px;text-underline-offset:3px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 
 <header><div class="wrap">
   <a class="mark" href="#top"><img src="/brand/ck-mark-1.png" width="34" height="34" alt="">CK Enterprises</a>
-  <nav><a href="#ventures">Projects</a><a class="pill" href="#card">My card</a></nav>
+  <nav><a href="#services">Services</a><a href="#ventures">Projects</a><a class="pill" href="#card">My card</a></nav>
+  <details class="menu"><summary>Menu</summary><div><a href="/websites-for-tradies/">Websites for tradies</a><a href="/get-found-on-google/">Getting found online</a><a href="/business-automation/">Custom automation</a><a href="#ventures">Projects</a><a href="#card">My card</a></div></details>
 </div></header>
 
 <main id="top">
@@ -140,7 +192,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     <div class="copy">
       <span class="label">CK Enterprises · Automation systems</span>
       <h1>Built once. <em>Runs itself.</em></h1>
-      <p>Websites, online listings and custom automation for small business.</p>
+      <p>Websites, online listings and custom automation for small business. We work online, for businesses in Australia and overseas.</p>
       <div class="cta"><a class="btn hot" href="#card">Get my card</a><a class="btn" href="#ventures">See what we are building ↓</a></div>
     </div>
     <figure class="heroart"><img src="assets/ck-mark-hero.webp" width="900" height="960" alt="CK Enterprises mark: a dark letter C with an orange play button inside it" fetchpriority="high"></figure>
@@ -151,25 +203,35 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section id="ventures"><div class="wrap">
   <div class="head reveal"><span class="label">01 / Projects</span><h2>One company. Several projects.</h2><p>Some are live, some are still being built. CK Enterprises is the company behind all of them.</p></div>
   <div class="grid">
-    <a class="v reveal" href="https://profilepro.online" target="_blank" rel="noopener"><div class="top"><span class="dot">Live</span><span>Consumer</span></div><img class="shot" src="assets/shot-profilepro.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="ProfilePro front page: the headline Your Face. Your Best Angle. Every Time. above before and after portrait examples"><h3>ProfilePro</h3><p>AI-assisted studio portraits for men, made from your own photos. For dating, work and social profiles.</p><span class="go">profilepro.online ↗</span></a>
+    <a class="v reveal" href="https://profilepro.online" target="_blank" rel="noopener"><div class="top"><span class="dot">Live</span><span>Consumer</span></div><img class="shot" src="assets/shot-profilepro.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="ProfilePro front page: the headline Your Face. Your Best Angle. Every Time. above before and after portrait examples"><h3>ProfilePro</h3><p>Studio-style portraits for men, made from your own photos. A high-quality budget alternative to an expensive in-person studio.</p><span class="go">profilepro.online ↗</span></a>
     <a class="v reveal" href="https://slopdox.com" target="_blank" rel="noopener"><div class="top"><span class="dot">Live</span><span>Website owners</span></div><img class="shot" src="assets/shot-slopdox.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="SlopDox front page: the headline Every bill behind your website. One tidy ledger. beside a sample ledger of services with renewal dates and costs"><h3>SlopDox</h3><p>Every service your website runs on in one ledger: what it costs, when it renews, and a warning before anything lapses.</p><span class="go">slopdox.com ↗</span></a>
-    <a class="v reveal" href="https://seozion.com" target="_blank" rel="noopener"><div class="top"><span class="dot">In build</span><span>Small business</span></div><h3>SEOzion</h3><p>Checks a small-business website, finds what holds it back on Google, Maps and AI search, and gives a plain-English fix plan. Comprehensive competitor analysis.</p><span class="go">seozion.com ↗</span></a>
-    <a class="v reveal" href="#card"><div class="top"><span class="dot">Pilot</span><span>Trades</span></div><h3>AI Visibility</h3><p>People now ask AI who to call. We check what it says about your business and fix what is missing.</p><span class="go">Ask for a free check →</span></a>
+    <a class="v reveal" href="https://seozion.com" target="_blank" rel="noopener"><div class="top"><span class="dot">In build</span><span>Small business</span></div><h3>SEOzion</h3><p>Checks a small-business website, finds what holds it back on Google, Maps and AI search, and gives a plain-English fix plan.</p><span class="go">seozion.com ↗</span></a>
+    <div class="v reveal"><div class="top"><span class="dot">In testing</span><span>Automation</span></div><h3>GlassBots</h3><p>A glass box system: automation you can look inside, so you can see each step it takes. Still being tested, and not open to the public yet.</p></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="head reveal"><span class="label">02 / How we work</span><h2>Agents do the work. A person signs it off.</h2></div>
+<section id="services"><div class="wrap">
+  <div class="head reveal"><span class="label">02 / For your business</span><h2>What you can ask us for.</h2><p>Every job is quoted in writing first, so you know what is in and what is out.</p></div>
   <div class="how reveal">
-    <div><span>A</span><h3>Research</h3><p>Agents read the market and write up what matters.</p></div>
-    <div><span>B</span><h3>Build</h3><p>Agents write, test and ship the software under review.</p></div>
-    <div><span>C</span><h3>Run</h3><p>Agents watch the projects. The founder approves anything that leaves the building.</p></div>
+    <div><h3>Websites</h3><p>A new website, or a better version of the one you have. Built from your own words, photos and logo.</p><a class="more" href="/websites-for-tradies/">Websites for tradies</a></div>
+    <div><h3>Online listings</h3><p>Your name, hours and contact details set up, or put right, where people look you up.</p><a class="more" href="/get-found-on-google/">Getting found online</a></div>
+    <div><h3>Custom automation</h3><p>A job that repeats every week, like quotes, follow-ups or reports, set up to run by itself.</p><a class="more" href="/business-automation/">How automation works</a></div>
+  </div>
+  <p class="free reveal"><b>Not sure where to start?</b> Send us your web address and we will send back a written review, free. <a href="mailto:admin@camkarlenterprises.com?subject=Free%20website%20review&amp;body=Hi%20Cam%2C%0A%0APlease%20look%20at%20my%20website%3A%20%0A%0ABusiness%20name%3A%20%0A%0AThanks">Ask for a free website review</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head reveal"><span class="label">03 / How we work</span><h2>Software does the legwork. A person signs it off.</h2></div>
+  <div class="how reveal">
+    <div><span>A</span><h3>Look</h3><p>We go through what you have now and write down what we would fix first.</p></div>
+    <div><span>B</span><h3>Build</h3><p>We build on a private copy and test it on a phone and a computer.</p></div>
+    <div><span>C</span><h3>Your yes</h3><p>You see it finished before your customers do. Nothing goes live until you say so.</p></div>
   </div>
 </div></section>
 
 <section id="card"><div class="wrap cardsec">
   <div class="reveal">
-    <div class="head" style="margin-bottom:0"><span class="label">03 / Card</span><h2>Here's my card.</h2><p>Whichever project we were talking about, this is where to reach me. Every message comes straight to the founder.</p></div>
+    <div class="head" style="margin-bottom:0"><span class="label">04 / Card</span><h2>Here's my card.</h2><p>Whichever project we were talking about, this is where to reach me. Every message reaches the founder.</p></div>
     <div class="mailbox"><a class="addr" id="addr" href="mailto:admin@camkarlenterprises.com">admin@camkarlenterprises.com</a><button class="btn hot" id="copy" type="button">Copy email</button></div>
   </div>
   <div class="reveal">
@@ -185,7 +247,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <footer><div class="wrap"><span>© 2026 CKE LLC. CK Enterprises.</span><span>Australia: Cam Karl Enterprises, ABN&nbsp;67&nbsp;262&nbsp;859&nbsp;533</span><span>15442 Ventura Blvd., Ste 201-3003, Sherman Oaks, CA 91403</span></div></footer>
 
 <script>
-const tk=['ProfilePro <b>live</b>','SEOzion <b>in build</b>','SlopDox <b>live</b>','AI Visibility <b>pilot</b>','Custom automation <b>built to order</b>'];
+const tk=['ProfilePro <b>live</b>','SlopDox <b>live</b>','SEOzion <b>in build</b>','GlassBots <b>in testing</b>','Custom automation <b>built to order</b>'];
 document.getElementById('tick').innerHTML=tk.map(s=>'<span>'+s+'</span>').join('').repeat(4);
 
 // Reveal on scroll
@@ -203,4 +265,9 @@ const cp=document.getElementById('copy');
 cp.addEventListener('click',()=>{const t=document.getElementById('addr');const done=()=>{cp.textContent='Copied';setTimeout(()=>cp.textContent='Copy email',1800);};
   const sel=()=>{const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected. Now copy';};
   try{navigator.clipboard.writeText(t.textContent).then(done,sel);}catch(_){sel();}});
+
+// Phone menu: close after a choice, a tap elsewhere or Escape
+const mn=document.querySelector('.menu');
+document.addEventListener('click',e=>{if(!mn.contains(e.target)||e.target.closest('.menu a'))mn.open=false;});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mn.open){mn.open=false;mn.firstElementChild.focus();}});
 </script>
